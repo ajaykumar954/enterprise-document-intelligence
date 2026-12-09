@@ -1,0 +1,76 @@
+AI GOVERNANCE POLICY
+
+Version: 1.0
+Effective Date: January 1, 2025
+
+PURPOSE
+
+The purpose of this policy is to establish guidelines for the responsible and secure use of Artificial Intelligence (AI) tools within the organization.
+
+SCOPE
+
+This policy applies to all employees, contractors, and third-party consultants who use AI technologies while performing business-related activities.
+
+APPROVED AI TOOLS
+
+The following AI tools are approved for business use:
+
+* Google Gemini
+* ChatGPT Enterprise
+* GitHub Copilot
+* Microsoft Copilot
+
+Employees must obtain written approval before using any AI tools not listed above.
+
+DATA PRIVACY REQUIREMENTS
+
+Employees must not upload or share the following information with public AI systems:
+
+* Customer personally identifiable information (PII)
+* Financial records
+* Confidential business documents
+* Employee performance records
+* Legal documents
+
+All AI usage must comply with company data protection policies.
+
+RESPONSIBLE AI USE
+
+Employees are responsible for reviewing and validating all AI-generated content before using it in business processes.
+
+AI-generated outputs must not be treated as final decisions without human review.
+
+AI should be used to support decision-making rather than replace human judgment.
+
+SECURITY REQUIREMENTS
+
+Employees must:
+
+* Use approved corporate accounts when accessing AI tools.
+* Enable multi-factor authentication.
+* Report suspected AI-related security incidents immediately.
+* Follow organizational cybersecurity policies.
+
+TRAINING REQUIREMENTS
+
+All employees must complete annual AI awareness training.
+
+Managers are responsible for ensuring team compliance with training requirements.
+
+COMPLIANCE
+
+Failure to comply with this policy may result in disciplinary action.
+
+The Information Security Office is responsible for monitoring compliance and conducting periodic audits.
+
+REVIEW CYCLE
+
+This policy will be reviewed annually to ensure alignment with evolving AI technologies, regulatory requirements, and organizational objectives.
+
+CONTACT INFORMATION
+
+For questions regarding this policy, contact the Information Security Office at:
+
+[security@company.com](mailto:security@company.com)
+
+END OF DOCUMENT

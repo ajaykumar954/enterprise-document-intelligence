@@ -1,0 +1,20 @@
+Employee_ID,Employee_Name,Department,Role,Experience_Years,AI_Adoption_Rate,Weekly_AI_Hours,Productivity_Improvement,Primary_AI_Tool,Training_Completed
+E001,John Smith,IT,Software Engineer,5,95,14,22,Gemini,Yes
+E002,Sarah Johnson,IT,DevOps Engineer,7,90,12,20,GitHub Copilot,Yes
+E003,Michael Brown,IT,QA Engineer,4,88,10,18,Gemini,Yes
+E004,Emily Davis,HR,HR Specialist,6,65,5,10,ChatGPT,Yes
+E005,David Wilson,HR,Recruiter,3,60,4,8,ChatGPT,No
+E006,Jessica Taylor,HR,HR Manager,8,70,6,12,Gemini,Yes
+E007,Robert Anderson,Finance,Financial Analyst,5,55,4,9,Gemini,Yes
+E008,James Jackson,Finance,Finance Manager,10,60,5,11,Gemini,Yes
+E009,Jennifer White,Marketing,Content Strategist,4,88,10,21,ChatGPT,Yes
+E010,William Harris,Marketing,Marketing Manager,7,92,11,24,Gemini,Yes
+E011,Susan Martin,Marketing,SEO Specialist,5,85,9,19,ChatGPT,Yes
+E012,Christopher Thompson,Operations,Operations Analyst,6,72,7,15,Gemini,Yes
+E013,Karen Garcia,Operations,Process Manager,8,75,8,17,Gemini,Yes
+E014,Daniel Martinez,Operations,Logistics Coordinator,3,68,6,13,ChatGPT,No
+E015,Nancy Robinson,Sales,Sales Executive,5,80,8,18,Gemini,Yes
+E016,Paul Clark,Sales,Sales Manager,9,82,9,20,Gemini,Yes
+E017,Betty Rodriguez,Sales,Account Executive,4,78,7,16,ChatGPT,Yes
+E018,Kevin Lewis,Customer Support,Support Specialist,2,62,5,11,ChatGPT,No
+E019,Amy Lee,Customer Support,Support Manager,7,70,6,14,Gemini,Yes
